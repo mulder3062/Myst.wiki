@@ -1,5 +1,3 @@
-# Myst Theme 1.0.7 Release Notes
-
 Myst Theme version 1.0.7 has been released! This update includes several style changes aimed at improving usability and readability.
 
 ## Key Changes
